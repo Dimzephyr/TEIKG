@@ -1,0 +1,8 @@
+indicator_id,indicator_name,field,service_dimension,polarity,unit,input_provenance
+IND-S-001,农产品供给,product_supply_capacity,供给,positive,kg/ha代理,农田分类×2025公报粮食单产
+IND-S-003,水资源供给,water_supply_capacity,供给,positive,mm代理,2025 CHIRPS降水×生态系统供水系数
+IND-S-004,水源涵养,water_conservation_capacity_haeq,调节,positive,mm代理,2025 CHIRPS降水×生态系统涵养系数
+IND-S-005,碳储量,carbon_storage_tC,调节,positive,tC/ha代理,八类生态系统碳密度情景值
+IND-S-006,固碳量,carbon_sequestration_proxy_tC_year,调节,positive,tC/(ha·yr)代理,2025 MODIS NPP换算代理
+IND-S-007,土壤保持量,soil_retention_capacity_haeq,调节,positive,0-1能力代理,覆盖保护×SRTM坡度×CHIRPS降水
+IND-S-009,生物多样性维护,habitat_quality_capacity,支撑,positive,0-1,八类基础分与VIIRS人类压力代理

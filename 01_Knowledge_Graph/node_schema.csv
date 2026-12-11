@@ -1,0 +1,42 @@
+node_label,property,type,required,description
+DataResource,id,string,true,Unique identifier of this node.
+DataResource,data_name,string,true,Controlled data-resource display name.
+DataResource,aliases,string,true,"Alias list from the frozen controlled vocabulary, retained as one textual value."
+DataResource,data_category,string,true,Data-resource vocabulary category.
+Dimension,id,string,true,Unique identifier of this node.
+Dimension,code,string,true,"Controlled category code, equal to this node's ID."
+Dimension,name_zh,string,true,Chinese display name of the controlled category.
+Document,id,string,true,Unique identifier of this node.
+Document,year,integer,true,Publication year recorded for the canonical paper.
+Document,primary_ecosystem,string,true,"Primary ecosystem assigned to the whole publication; document exports use canonical ecosystem codes, and private evidence retains the historical source-language tag."
+Document,regional_fit,string,true,Geographical transfer category used by the extraction archive.
+Document,total_pages,integer,true,Number of PDF pages in the archived document.
+Document,title,string,false,Bibliographic title from a source file or matched catalog. Catalog-only candidates must also agree with the complete typeset heading.
+Document,doi,string,false,Normalized DOI recorded in the source publication or a matched catalog record.
+Document,journal,string,false,"Periodical supported by a source metadata field, a catalog record, or a journal header on the source page."
+Document,title_source,string,false,Provenance of the title field. Missing where the title was withheld.
+Document,doi_source,string,false,Provenance of the DOI field. Missing where no single DOI was retained.
+Document,journal_source,string,false,Provenance of the journal field. Missing where no supported journal was retained.
+Ecosystem,id,string,true,Unique identifier of this node.
+Ecosystem,code,string,true,"Controlled category code, equal to this node's ID."
+Ecosystem,name_zh,string,true,Chinese display name of the controlled category.
+Evidence,id,string,true,Unique identifier of this node.
+Evidence,document_id,string,true,Identifier of the source publication.
+Evidence,pdf_page,integer,true,"One-based PDF page index in the source archive, independent of the printed page number."
+Evidence,claim_type,string,true,"Machine action assigned to the passage or entity. The fragment distribution counts each passage once. Claims are entity-specific. The five-label selection set is used, calculated, selected, validated and defined."
+Evidence,machine_candidate_score,double,true,"Numerical score from the extraction rules, not a probability calibrated against human judgments."
+Indicator,id,string,true,Unique identifier of this node.
+Indicator,preferred_name,string,true,Controlled indicator name in the frozen lexicon.
+Indicator,indicator_kind,string,true,Substantive domain or validation-metric role in the frozen lexicon.
+Indicator,dimension_id,string,true,Controlled primary assessment dimension identifier.
+Indicator,polarity,string,true,Interpretation of increasing indicator values in the vocabulary.
+Indicator,unit_hint,string,true,"Suggested vocabulary unit, distinct from the unit of a regional implementation."
+Indicator,ecosystem_scope,string,true,Semicolon-delimited original vocabulary scope or 'all'.
+Indicator,entity_type,string,true,"Frozen entity role. In the indicator vocabulary, INDICATOR and VALIDATION distinguish substantive entries from validation metrics."
+Indicator,aliases,string,true,"Alias list from the frozen controlled vocabulary, retained as one textual value."
+Indicator,data_availability_nx,string,true,"Regional availability category in the vocabulary, distinct from observed 2025 grid coverage."
+Indicator,complexity,string,true,Vocabulary category for implementation complexity.
+Method,id,string,true,Unique identifier of this node.
+Method,method_name,string,true,Controlled method display name.
+Method,aliases,string,true,"Alias list from the frozen controlled vocabulary, retained as one textual value."
+Method,method_role,string,true,Role assigned in the methods vocabulary.

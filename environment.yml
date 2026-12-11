@@ -1,0 +1,23 @@
+name: teikg-public-1-0-0
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12.13
+  - pip
+  - pip:
+      - numpy==2.2.6
+      - pandas==2.3.3
+      - scipy==1.15.3
+      - scikit-learn==1.7.2
+      - matplotlib==3.11.2
+      - PyMuPDF==2.2
+      - Pillow==13.0.0
+      - pyarrow==19.0.1
+      - rdflib==7.6.0
+      - JPype1==1.8.1
+      - geopandas==1.2.1
+      - pyogrio==0.13.0
+      - rasterio==1.5.2
+      - pyproj==3.8.0
+      - affine==3.0.1
+

@@ -1,0 +1,4 @@
+Public package checks and chart rendering: CPython 3.12.13 (64-bit).
+QGIS geographic rendering: QGIS 4.2.3, bundled CPython 3.12.15.
+The independent regional baseline was also checked on CPython 3.10.20 using NumPy 2.2.6, pandas 2.3.3, SciPy 1.15.3, and scikit-learn 1.7.2.
+

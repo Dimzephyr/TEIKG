@@ -1,0 +1,618 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:teikg="urn:teikg:model:"
+>
+  <rdf:Description rdf:about="urn:teikg:model:Dimension_name_zh">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:comment xml:lang="en">Chinese display name of the controlled category.</rdfs:comment>
+    <rdfs:domain rdf:resource="urn:teikg:model:Dimension"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <teikg:fieldName>name_zh</teikg:fieldName>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:teikg:model:Method_id">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:comment xml:lang="en">Unique identifier of this node.</rdfs:comment>
+    <rdfs:domain rdf:resource="urn:teikg:model:Method"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <teikg:fieldName>id</teikg:fieldName>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:teikg:model:Document_title_source">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="urn:teikg:model:Document"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:comment xml:lang="en">Provenance of the title field. Missing where the title was withheld.</rdfs:comment>
+    <teikg:fieldName>title_source</teikg:fieldName>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:teikg:model:fieldName">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:teikg:model:Ecosystem_name_zh">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:comment xml:lang="en">Chinese display name of the controlled category.</rdfs:comment>
+    <rdfs:domain rdf:resource="urn:teikg:model:Ecosystem"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <teikg:fieldName>name_zh</teikg:fieldName>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:teikg:model:ContextAssertion_record_layer">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="urn:teikg:model:ContextAssertion"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <teikg:fieldName>record_layer</teikg:fieldName>
+    <rdfs:comment xml:lang="en">context_edges identifies structural triples.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:teikg:model:ContextAssertion_predicate">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:comment xml:lang="en">Exact directed relation type, including the historical extraction names.</rdfs:comment>
+    <rdfs:domain rdf:resource="urn:teikg:model:ContextAssertion"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <teikg:fieldName>predicate</teikg:fieldName>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:teikg:model:Evidence_document_id">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:comment xml:lang="en">Identifier of the source publication.</rdfs:comment>
+    <rdfs:domain rdf:resource="urn:teikg:model:Evidence"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <teikg:fieldName>document_id</teikg:fieldName>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:teikg:model:ContextAssertion_id">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="urn:teikg:model:ContextAssertion"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <teikg:fieldName>id</teikg:fieldName>
+    <rdfs:comment xml:lang="en">Deterministic ctx_ key for a structural triple in the public release.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:teikg:model:CandidateAssertion_record_layer">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="urn:teikg:model:CandidateAssertion"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <teikg:fieldName>record_layer</teikg:fieldName>
+    <rdfs:comment xml:lang="en">relations identifies a machine-extracted candidate relationship.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:teikg:model:MachineClaim_entity_type">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:comment xml:lang="en">Frozen entity role. In the indicator vocabulary, INDICATOR and VALIDATION distinguish substantive entries from validation metrics.</rdfs:comment>
+    <rdfs:domain rdf:resource="urn:teikg:model:MachineClaim"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <teikg:fieldName>entity_type</teikg:fieldName>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:teikg:model:DataResource_data_name">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:comment xml:lang="en">Controlled data-resource display name.</rdfs:comment>
+    <rdfs:domain rdf:resource="urn:teikg:model:DataResource"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <teikg:fieldName>data_name</teikg:fieldName>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:teikg:model:Document_journal_source">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="urn:teikg:model:Document"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:comment xml:lang="en">Provenance of the journal field. Missing where no supported journal was retained.</rdfs:comment>
+    <teikg:fieldName>journal_source</teikg:fieldName>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:teikg:model:DataResource_aliases">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:comment xml:lang="en">Alias list from the frozen controlled vocabulary, retained as one textual value.</rdfs:comment>
+    <rdfs:domain rdf:resource="urn:teikg:model:DataResource"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <teikg:fieldName>aliases</teikg:fieldName>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:teikg:model:adjudicatedVerdict">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:comment xml:lang="en">The S4 verdict distinguishes exact support, substantive use with an incorrect label, and a false positive.</rdfs:comment>
+    <rdfs:domain rdf:resource="urn:teikg:model:ReviewDecision"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:teikg:model:Indicator_entity_type">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:comment xml:lang="en">Frozen entity role. In the indicator vocabulary, INDICATOR and VALIDATION distinguish substantive entries from validation metrics.</rdfs:comment>
+    <rdfs:domain rdf:resource="urn:teikg:model:Indicator"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <teikg:fieldName>entity_type</teikg:fieldName>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:teikg:model:Dimension_id">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:comment xml:lang="en">Unique identifier of this node.</rdfs:comment>
+    <rdfs:domain rdf:resource="urn:teikg:model:Dimension"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <teikg:fieldName>id</teikg:fieldName>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:teikg:model:CandidateAssertion">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment xml:lang="en">RDF reification of an evidence-qualified property-graph edge. Each physical relation ID identifies one statement even when another has the same subject, predicate and object.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Statement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:teikg:model:Document_primary_ecosystem">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:comment xml:lang="en">Primary ecosystem assigned to the whole publication; document exports use canonical ecosystem codes, and private evidence retains the historical source-language tag.</rdfs:comment>
+    <rdfs:domain rdf:resource="urn:teikg:model:Document"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <teikg:fieldName>primary_ecosystem</teikg:fieldName>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:teikg:model:Document_regional_fit">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:comment xml:lang="en">Geographical transfer category used by the extraction archive.</rdfs:comment>
+    <rdfs:domain rdf:resource="urn:teikg:model:Document"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <teikg:fieldName>regional_fit</teikg:fieldName>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:teikg:model:reviewedIndicator">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="urn:teikg:model:ReviewedApplication"/>
+    <rdfs:range rdf:resource="urn:teikg:model:Indicator"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:teikg:model:Ecosystem">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment xml:lang="en">One of eight controlled ecosystem types used for document-level grouping and lexicon scope.</rdfs:comment>
+    <teikg:physicalTable>ecosystems.csv</teikg:physicalTable>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:teikg:model:IN_LEXICON_SCOPE">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:comment xml:lang="en">Allowed ecosystem from the controlled vocabulary. 'all' expands to eight edges; 'farmland' maps to 'cropland'. This gate does not assert a confirmed application.</rdfs:comment>
+    <rdfs:domain rdf:resource="urn:teikg:model:Indicator"/>
+    <rdfs:range rdf:resource="urn:teikg:model:Ecosystem"/>
+    <teikg:recordLayer>context_edges</teikg:recordLayer>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:teikg:model:Indicator_data_availability_nx">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:comment xml:lang="en">Regional availability category in the vocabulary, distinct from observed 2025 grid coverage.</rdfs:comment>
+    <rdfs:domain rdf:resource="urn:teikg:model:Indicator"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <teikg:fieldName>data_availability_nx</teikg:fieldName>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:teikg:model:EVIDENCE_SUPPORTS_INDICATOR_CANDIDATE">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:comment xml:lang="en">Candidate match to a substantive indicator, one edge per entity-level claim. A machine label, including mentioned or limited, does not establish substantive use.</rdfs:comment>
+    <rdfs:domain rdf:resource="urn:teikg:model:Evidence"/>
+    <rdfs:range rdf:resource="urn:teikg:model:Indicator"/>
+    <teikg:recordLayer>relations</teikg:recordLayer>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:teikg:model:CandidateAssertion_predicate">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:comment xml:lang="en">Exact directed relation type, including the historical extraction names.</rdfs:comment>
+    <rdfs:domain rdf:resource="urn:teikg:model:CandidateAssertion"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <teikg:fieldName>predicate</teikg:fieldName>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:teikg:model:Document_doi">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="urn:teikg:model:Document"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:comment xml:lang="en">Normalized DOI recorded in the source publication or a matched catalog record.</rdfs:comment>
+    <teikg:fieldName>doi</teikg:fieldName>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:teikg:model:ContextAssertion_target_id">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:comment xml:lang="en">Identifier of the object node.</rdfs:comment>
+    <rdfs:domain rdf:resource="urn:teikg:model:ContextAssertion"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <teikg:fieldName>target_id</teikg:fieldName>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:teikg:model:Ecosystem_code">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:comment xml:lang="en">Controlled category code, equal to this node's ID.</rdfs:comment>
+    <rdfs:domain rdf:resource="urn:teikg:model:Ecosystem"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <teikg:fieldName>code</teikg:fieldName>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:teikg:model:MachineClaim_machine_candidate_score">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:comment xml:lang="en">Numerical score from the extraction rules, not a probability calibrated against human judgments.</rdfs:comment>
+    <rdfs:domain rdf:resource="urn:teikg:model:MachineClaim"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#double"/>
+    <teikg:fieldName>machine_candidate_score</teikg:fieldName>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:teikg:model:ContextAssertion">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment xml:lang="en">A document or vocabulary link derived from the frozen catalogue. Its triple is unique and distinct from the candidate assertion records.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Statement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:teikg:model:HAS_EVIDENCE">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:comment xml:lang="en">Source-paper containment. One paper contains zero or more retained records; each evidence record has exactly one source document.</rdfs:comment>
+    <rdfs:domain rdf:resource="urn:teikg:model:Document"/>
+    <rdfs:range rdf:resource="urn:teikg:model:Evidence"/>
+    <teikg:recordLayer>context_edges</teikg:recordLayer>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:teikg:model:Document_journal">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="urn:teikg:model:Document"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:comment xml:lang="en">Periodical supported by a source metadata field, a catalog record, or a journal header on the source page.</rdfs:comment>
+    <teikg:fieldName>journal</teikg:fieldName>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:teikg:model:Indicator_complexity">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:comment xml:lang="en">Vocabulary category for implementation complexity.</rdfs:comment>
+    <rdfs:domain rdf:resource="urn:teikg:model:Indicator"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <teikg:fieldName>complexity</teikg:fieldName>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:teikg:model:reviewsClaim">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="urn:teikg:model:ReviewDecision"/>
+    <rdfs:range rdf:resource="urn:teikg:model:MachineClaim"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:teikg:model:MachineClaim_indicator_id">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:comment xml:lang="en">Controlled identifier of the matched indicator or validation metric.</rdfs:comment>
+    <rdfs:domain rdf:resource="urn:teikg:model:MachineClaim"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <teikg:fieldName>indicator_id</teikg:fieldName>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:teikg:model:CandidateAssertion_human_review_status">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="urn:teikg:model:CandidateAssertion"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:comment xml:lang="en">adjudicated for the 100 human-audited assertions; otherwise not_audited.</rdfs:comment>
+    <teikg:fieldName>human_review_status</teikg:fieldName>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:teikg:model:CandidateAssertion_source_id">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:comment xml:lang="en">Identifier of the subject node.</rdfs:comment>
+    <rdfs:domain rdf:resource="urn:teikg:model:CandidateAssertion"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <teikg:fieldName>source_id</teikg:fieldName>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:teikg:model:CandidateAssertion_adjudicated_verdict">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="urn:teikg:model:CandidateAssertion"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:comment xml:lang="en">Separate human verdict on an audited assertion.</rdfs:comment>
+    <teikg:fieldName>adjudicated_verdict</teikg:fieldName>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:teikg:model:Indicator_aliases">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:comment xml:lang="en">Alias list from the frozen controlled vocabulary, retained as one textual value.</rdfs:comment>
+    <rdfs:domain rdf:resource="urn:teikg:model:Indicator"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <teikg:fieldName>aliases</teikg:fieldName>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:teikg:model:Indicator_unit_hint">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:comment xml:lang="en">Suggested vocabulary unit, distinct from the unit of a regional implementation.</rdfs:comment>
+    <rdfs:domain rdf:resource="urn:teikg:model:Indicator"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <teikg:fieldName>unit_hint</teikg:fieldName>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:teikg:model:MachineClaim_evidence_id">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:comment xml:lang="en">Identifier of the source passage.</rdfs:comment>
+    <rdfs:domain rdf:resource="urn:teikg:model:MachineClaim"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <teikg:fieldName>evidence_id</teikg:fieldName>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:teikg:model:Dimension">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment xml:lang="en">A controlled assessment dimension from an indicator's vocabulary entry.</rdfs:comment>
+    <teikg:physicalTable>dimensions.csv</teikg:physicalTable>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:teikg:model:Indicator_preferred_name">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:comment xml:lang="en">Controlled indicator name in the frozen lexicon.</rdfs:comment>
+    <rdfs:domain rdf:resource="urn:teikg:model:Indicator"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <teikg:fieldName>preferred_name</teikg:fieldName>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:teikg:model">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <rdfs:label xml:lang="en">Traceable Ecological Indicator Knowledge Graph (TEIKG)</rdfs:label>
+    <owl:versionInfo>1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:teikg:model:EVIDENCE_VALIDATES_WITH_METRIC">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:comment xml:lang="en">Candidate match to one of four validation-metric vocabulary entries. This predicate alone establishes neither human confirmation nor external validation.</rdfs:comment>
+    <rdfs:domain rdf:resource="urn:teikg:model:Evidence"/>
+    <rdfs:range rdf:resource="urn:teikg:model:Indicator"/>
+    <teikg:recordLayer>relations</teikg:recordLayer>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:teikg:model:DataResource">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment xml:lang="en">A controlled data-product or resource term; a match is evidence of co-occurrence.</rdfs:comment>
+    <teikg:physicalTable>data_resources.csv</teikg:physicalTable>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:teikg:model:confirmedTargetEcosystem">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="urn:teikg:model:ReviewedApplication"/>
+    <rdfs:range rdf:resource="urn:teikg:model:Ecosystem"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:teikg:model:CandidateAssertion_target_id">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:comment xml:lang="en">Identifier of the object node.</rdfs:comment>
+    <rdfs:domain rdf:resource="urn:teikg:model:CandidateAssertion"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <teikg:fieldName>target_id</teikg:fieldName>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:teikg:model:Dimension_code">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:comment xml:lang="en">Controlled category code, equal to this node's ID.</rdfs:comment>
+    <rdfs:domain rdf:resource="urn:teikg:model:Dimension"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <teikg:fieldName>code</teikg:fieldName>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:teikg:model:CandidateAssertion_evidence_id">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:comment xml:lang="en">Identifier of the source passage.</rdfs:comment>
+    <rdfs:domain rdf:resource="urn:teikg:model:CandidateAssertion"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <teikg:fieldName>evidence_id</teikg:fieldName>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:teikg:model:MachineClaim">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment xml:lang="en">Row-level machine claim. In Neo4j this record is stored as properties of its single evidence-to-indicator edge, not as an eighth entity type.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Statement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:teikg:model:Method_method_name">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:comment xml:lang="en">Controlled method display name.</rdfs:comment>
+    <rdfs:domain rdf:resource="urn:teikg:model:Method"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <teikg:fieldName>method_name</teikg:fieldName>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:teikg:model:MachineClaim_claim_type">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:comment xml:lang="en">Machine action assigned to the passage or entity. The fragment distribution counts each passage once. Claims are entity-specific. The five-label selection set is used, calculated, selected, validated and defined.</rdfs:comment>
+    <rdfs:domain rdf:resource="urn:teikg:model:MachineClaim"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <teikg:fieldName>claim_type</teikg:fieldName>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:teikg:model:Document">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment xml:lang="en">A publication record in the 9,938-paper main corpus. A paper can have no retained passage.</rdfs:comment>
+    <teikg:physicalTable>documents.csv</teikg:physicalTable>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:teikg:model:Document_doi_source">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="urn:teikg:model:Document"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:comment xml:lang="en">Provenance of the DOI field. Missing where no single DOI was retained.</rdfs:comment>
+    <teikg:fieldName>doi_source</teikg:fieldName>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:teikg:model:Document_total_pages">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:comment xml:lang="en">Number of PDF pages in the archived document.</rdfs:comment>
+    <rdfs:domain rdf:resource="urn:teikg:model:Document"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    <teikg:fieldName>total_pages</teikg:fieldName>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:teikg:model:MachineClaim_document_id">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:comment xml:lang="en">Identifier of the source publication.</rdfs:comment>
+    <rdfs:domain rdf:resource="urn:teikg:model:MachineClaim"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <teikg:fieldName>document_id</teikg:fieldName>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:teikg:model:CandidateAssertion_id">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:comment xml:lang="en">Unique identifier of this candidate relationship.</rdfs:comment>
+    <rdfs:domain rdf:resource="urn:teikg:model:CandidateAssertion"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <teikg:fieldName>id</teikg:fieldName>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:teikg:model:Method_method_role">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:comment xml:lang="en">Role assigned in the methods vocabulary.</rdfs:comment>
+    <rdfs:domain rdf:resource="urn:teikg:model:Method"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <teikg:fieldName>method_role</teikg:fieldName>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:teikg:model:Indicator_ecosystem_scope">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:comment xml:lang="en">Semicolon-delimited original vocabulary scope or 'all'.</rdfs:comment>
+    <rdfs:domain rdf:resource="urn:teikg:model:Indicator"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <teikg:fieldName>ecosystem_scope</teikg:fieldName>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:teikg:model:Document_title">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="urn:teikg:model:Document"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:comment xml:lang="en">Bibliographic title from a source file or matched catalog. Catalog-only candidates must also agree with the complete typeset heading.</rdfs:comment>
+    <teikg:fieldName>title</teikg:fieldName>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:teikg:model:Ecosystem_id">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:comment xml:lang="en">Unique identifier of this node.</rdfs:comment>
+    <rdfs:domain rdf:resource="urn:teikg:model:Ecosystem"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <teikg:fieldName>id</teikg:fieldName>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:teikg:model:reviewedPassage">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="urn:teikg:model:ReviewedApplication"/>
+    <rdfs:range rdf:resource="urn:teikg:model:Evidence"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:teikg:model:Method_aliases">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:comment xml:lang="en">Alias list from the frozen controlled vocabulary, retained as one textual value.</rdfs:comment>
+    <rdfs:domain rdf:resource="urn:teikg:model:Method"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <teikg:fieldName>aliases</teikg:fieldName>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:teikg:model:CandidateAssertion_claim_id">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:comment xml:lang="en">Identifier of the entity-specific machine claim supporting this candidate relation.</rdfs:comment>
+    <rdfs:domain rdf:resource="urn:teikg:model:CandidateAssertion"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <teikg:fieldName>claim_id</teikg:fieldName>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:teikg:model:Indicator_polarity">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:comment xml:lang="en">Interpretation of increasing indicator values in the vocabulary.</rdfs:comment>
+    <rdfs:domain rdf:resource="urn:teikg:model:Indicator"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <teikg:fieldName>polarity</teikg:fieldName>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:teikg:model:HAS_PRIMARY_ECOSYSTEM">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:comment xml:lang="en">Primary ecosystem of the paper used for selection counts. This assignment is distinct from a reviewer's passage-specific attribution.</rdfs:comment>
+    <rdfs:domain rdf:resource="urn:teikg:model:Document"/>
+    <rdfs:range rdf:resource="urn:teikg:model:Ecosystem"/>
+    <teikg:recordLayer>context_edges</teikg:recordLayer>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:teikg:model:Evidence_id">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:comment xml:lang="en">Unique identifier of this node.</rdfs:comment>
+    <rdfs:domain rdf:resource="urn:teikg:model:Evidence"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <teikg:fieldName>id</teikg:fieldName>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:teikg:model:DataResource_data_category">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:comment xml:lang="en">Data-resource vocabulary category.</rdfs:comment>
+    <rdfs:domain rdf:resource="urn:teikg:model:DataResource"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <teikg:fieldName>data_category</teikg:fieldName>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:teikg:model:INDICATOR_COOCCURS_WITH_METHOD">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:comment xml:lang="en">A method and indicator matched in the same passage. Each evidence-qualified match is retained, including repeated endpoint pairs.</rdfs:comment>
+    <rdfs:domain rdf:resource="urn:teikg:model:Indicator"/>
+    <rdfs:range rdf:resource="urn:teikg:model:Method"/>
+    <teikg:recordLayer>relations</teikg:recordLayer>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:teikg:model:Evidence_claim_type">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:comment xml:lang="en">Machine action assigned to the passage or entity. The fragment distribution counts each passage once. Claims are entity-specific. The five-label selection set is used, calculated, selected, validated and defined.</rdfs:comment>
+    <rdfs:domain rdf:resource="urn:teikg:model:Evidence"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <teikg:fieldName>claim_type</teikg:fieldName>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:teikg:model:Evidence_machine_candidate_score">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:comment xml:lang="en">Numerical score from the extraction rules, not a probability calibrated against human judgments.</rdfs:comment>
+    <rdfs:domain rdf:resource="urn:teikg:model:Evidence"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#double"/>
+    <teikg:fieldName>machine_candidate_score</teikg:fieldName>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:teikg:model:supportedBy">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="urn:teikg:model:CandidateAssertion"/>
+    <rdfs:range rdf:resource="urn:teikg:model:Evidence"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:teikg:model:ReviewDecision">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment xml:lang="en">A separate adjudication about one sampled machine claim. It does not rewrite a frozen candidate assertion.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:teikg:model:ContextAssertion_source_id">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:comment xml:lang="en">Identifier of the subject node.</rdfs:comment>
+    <rdfs:domain rdf:resource="urn:teikg:model:ContextAssertion"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <teikg:fieldName>source_id</teikg:fieldName>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:teikg:model:ReviewedApplication">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment xml:lang="en">Source-review concept: a reviewed passage supports the indicator, the original authors' action and the ecological target. This conceptual class is not instantiated from catalogue or scope edges.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:teikg:model:MachineClaim_id">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:comment xml:lang="en">Unique identifier of this machine claim.</rdfs:comment>
+    <rdfs:domain rdf:resource="urn:teikg:model:MachineClaim"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <teikg:fieldName>id</teikg:fieldName>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:teikg:model:Indicator_indicator_kind">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:comment xml:lang="en">Substantive domain or validation-metric role in the frozen lexicon.</rdfs:comment>
+    <rdfs:domain rdf:resource="urn:teikg:model:Indicator"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <teikg:fieldName>indicator_kind</teikg:fieldName>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:teikg:model:sourceClaim">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="urn:teikg:model:CandidateAssertion"/>
+    <rdfs:range rdf:resource="urn:teikg:model:MachineClaim"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:teikg:model:HAS_DIMENSION">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:comment xml:lang="en">Primary assessment dimension in the controlled vocabulary.</rdfs:comment>
+    <rdfs:domain rdf:resource="urn:teikg:model:Indicator"/>
+    <rdfs:range rdf:resource="urn:teikg:model:Dimension"/>
+    <teikg:recordLayer>context_edges</teikg:recordLayer>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:teikg:model:Document_year">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:comment xml:lang="en">Publication year recorded for the canonical paper.</rdfs:comment>
+    <rdfs:domain rdf:resource="urn:teikg:model:Document"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    <teikg:fieldName>year</teikg:fieldName>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:teikg:model:Indicator">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment xml:lang="en">A controlled vocabulary entry. The 59 substantive candidates and four validation metrics share this node label; entity_type distinguishes their roles.</rdfs:comment>
+    <teikg:physicalTable>indicators.csv</teikg:physicalTable>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:teikg:model:Indicator_dimension_id">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:comment xml:lang="en">Controlled primary assessment dimension identifier.</rdfs:comment>
+    <rdfs:domain rdf:resource="urn:teikg:model:Indicator"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <teikg:fieldName>dimension_id</teikg:fieldName>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:teikg:model:CandidateAssertion_document_id">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:comment xml:lang="en">Identifier of the source publication.</rdfs:comment>
+    <rdfs:domain rdf:resource="urn:teikg:model:CandidateAssertion"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <teikg:fieldName>document_id</teikg:fieldName>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:teikg:model:Evidence_pdf_page">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:comment xml:lang="en">One-based PDF page index in the source archive, independent of the printed page number.</rdfs:comment>
+    <rdfs:domain rdf:resource="urn:teikg:model:Evidence"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    <teikg:fieldName>pdf_page</teikg:fieldName>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:teikg:model:DataResource_id">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:comment xml:lang="en">Unique identifier of this node.</rdfs:comment>
+    <rdfs:domain rdf:resource="urn:teikg:model:DataResource"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <teikg:fieldName>id</teikg:fieldName>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:teikg:model:Document_id">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:comment xml:lang="en">Unique identifier of this node.</rdfs:comment>
+    <rdfs:domain rdf:resource="urn:teikg:model:Document"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <teikg:fieldName>id</teikg:fieldName>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:teikg:model:sourceDocument">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="urn:teikg:model:CandidateAssertion"/>
+    <rdfs:range rdf:resource="urn:teikg:model:Document"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:teikg:model:recordLayer">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:teikg:model:INDICATOR_COOCCURS_WITH_DATA_RESOURCE">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:comment xml:lang="en">A data-resource term and indicator matched in the same passage. A match does not establish that the resource measured that indicator.</rdfs:comment>
+    <rdfs:domain rdf:resource="urn:teikg:model:Indicator"/>
+    <rdfs:range rdf:resource="urn:teikg:model:DataResource"/>
+    <teikg:recordLayer>relations</teikg:recordLayer>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:teikg:model:Indicator_id">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:comment xml:lang="en">Unique identifier of this node.</rdfs:comment>
+    <rdfs:domain rdf:resource="urn:teikg:model:Indicator"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <teikg:fieldName>id</teikg:fieldName>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:teikg:model:Method">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment xml:lang="en">A controlled method term; a matched term in a passage is evidence of co-occurrence.</rdfs:comment>
+    <teikg:physicalTable>methods.csv</teikg:physicalTable>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:teikg:model:physicalTable">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:teikg:model:Evidence">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment xml:lang="en">A machine-retained passage with a one-based page reference. One passage can match several indicators.</rdfs:comment>
+    <teikg:physicalTable>evidence.csv</teikg:physicalTable>
+  </rdf:Description>
+</rdf:RDF>

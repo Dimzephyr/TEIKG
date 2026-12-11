@@ -1,0 +1,13 @@
+indicator_id,indicator_name,field,dimension,polarity,unit,input_provenance
+IND-H-001,生态用地比例,ecological_land_ratio,结构,positive,0-1,2025八类分类1km面积比例
+IND-H-002,植被覆盖度,fvc_class_proxy,质量,positive,0-1,2025 Sentinel-2 NDVI像元二分模型并以类别值补缺
+IND-H-006,净初级生产力,npp_class_proxy_gC_m2_year,功能,positive,gC/(m2·yr),2025 MODIS MOD17A2HGF PsnNet年度合计
+IND-H-008,生境质量,habitat_quality_class_proxy,功能,positive,0-1,八类基础分与VIIRS人类压力代理
+IND-H-016,破碎度,edge_density_m_km2,结构,negative,m/km2,2025分类3×3邻域边缘代理
+IND-H-017,地表温度,lst_anomaly_c,质量,negative,°C,2025 Landsat 8/9生长季地表温度距平
+IND-H-019,水面稳定性,water_area_stability,质量,positive,0-1,2025 Sentinel-2 4—10月水体出现频率
+IND-H-030,生态恢复力,landcover_resilience_proxy,稳定,positive,0-1,2016—2025 MODIS NDVI年际变异代理
+IND-H-032,干旱指数,drought_index,稳定,negative,标准化值,2025 CHIRPS降水相对2016—2024均值的标准化亏缺
+IND-H-033,人类活动强度,human_pressure_proxy,稳定,negative,0-1,2025 VIIRS夜光与城市分类组合代理
+IND-H-038,变化趋势,natural_cover_trend_per_decade,稳定,positive,NDVI/10年,2016—2025 MODIS NDVI线性趋势
+IND-H-041,土壤/水体盐度,soil_water_salinity,质量,negative,光谱指数0-1,2025 Sentinel-2盐度光谱代理

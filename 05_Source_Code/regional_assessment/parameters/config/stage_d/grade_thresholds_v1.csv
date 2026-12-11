@@ -1,0 +1,11 @@
+domain,grade_code,grade_name,lower_inclusive,upper_inclusive,method,status,version
+health,I,优,0.8,1.0,normalized_score_equal_interval,PROJECT_DEFAULT_AWAITING_REAL_EXPERT_CONFIRMATION,v1
+health,II,良,0.6,0.8,normalized_score_equal_interval,PROJECT_DEFAULT_AWAITING_REAL_EXPERT_CONFIRMATION,v1
+health,III,中,0.4,0.6,normalized_score_equal_interval,PROJECT_DEFAULT_AWAITING_REAL_EXPERT_CONFIRMATION,v1
+health,IV,较差,0.2,0.4,normalized_score_equal_interval,PROJECT_DEFAULT_AWAITING_REAL_EXPERT_CONFIRMATION,v1
+health,V,差,0.0,0.2,normalized_score_equal_interval,PROJECT_DEFAULT_AWAITING_REAL_EXPERT_CONFIRMATION,v1
+service,I,优,0.8,1.0,normalized_score_equal_interval,PROJECT_DEFAULT_AWAITING_REAL_EXPERT_CONFIRMATION,v1
+service,II,良,0.6,0.8,normalized_score_equal_interval,PROJECT_DEFAULT_AWAITING_REAL_EXPERT_CONFIRMATION,v1
+service,III,中,0.4,0.6,normalized_score_equal_interval,PROJECT_DEFAULT_AWAITING_REAL_EXPERT_CONFIRMATION,v1
+service,IV,较差,0.2,0.4,normalized_score_equal_interval,PROJECT_DEFAULT_AWAITING_REAL_EXPERT_CONFIRMATION,v1
+service,V,差,0.0,0.2,normalized_score_equal_interval,PROJECT_DEFAULT_AWAITING_REAL_EXPERT_CONFIRMATION,v1

@@ -1,0 +1,9 @@
+class_code,class_name_cn,class_name_en,description,parent_code,active
+1,森林,forest,以乔木林和成片林地为主,,1
+2,草原,grassland,天然或半天然草地,,1
+3,农田,cropland,水田旱地及其他耕作地,,1
+4,湿地,wetland,沼泽滩地及季节性湿地,,1
+5,河流,river,线状河流水体及河道,,1
+6,湖泊,lake,天然或人工面状湖库水体,,1
+7,荒漠,desert,荒漠裸地沙地及稀疏植被地,,1
+8,城市,urban,城镇建设用地及主要不透水面,,1

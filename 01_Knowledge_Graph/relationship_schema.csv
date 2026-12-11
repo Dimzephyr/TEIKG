@@ -1,0 +1,63 @@
+relationship_type,source_label,target_label,property,type,required,description
+EVIDENCE_SUPPORTS_INDICATOR_CANDIDATE,Evidence,Indicator,id,string,true,Original stable public relationship ID for a candidate assertion; structural edges use a deterministic ctx_ identifier.
+EVIDENCE_SUPPORTS_INDICATOR_CANDIDATE,Evidence,Indicator,source_id,string,true,ID of source node; maps to the relationship start.
+EVIDENCE_SUPPORTS_INDICATOR_CANDIDATE,Evidence,Indicator,target_id,string,true,ID of target node; maps to the relationship end.
+EVIDENCE_SUPPORTS_INDICATOR_CANDIDATE,Evidence,Indicator,predicate,string,true,Neo4j relationship type.
+EVIDENCE_SUPPORTS_INDICATOR_CANDIDATE,Evidence,Indicator,record_layer,string,true,Candidate relation from extraction (relations) or deterministic vocabulary/document link (context_edges).
+EVIDENCE_SUPPORTS_INDICATOR_CANDIDATE,Evidence,Indicator,evidence_id,string,true,Public ID of supporting evidence fragment.
+EVIDENCE_SUPPORTS_INDICATOR_CANDIDATE,Evidence,Indicator,document_id,string,true,Public ID of source document.
+EVIDENCE_SUPPORTS_INDICATOR_CANDIDATE,Evidence,Indicator,claim_id,string,true,Public ID of matched indicator assertion.
+EVIDENCE_SUPPORTS_INDICATOR_CANDIDATE,Evidence,Indicator,claim_type,string,true,Original machine action assigned to the assertion.
+EVIDENCE_SUPPORTS_INDICATOR_CANDIDATE,Evidence,Indicator,human_review_status,string,true,adjudicated for the 100 human-audited assertions; otherwise not_audited.
+EVIDENCE_SUPPORTS_INDICATOR_CANDIDATE,Evidence,Indicator,adjudicated_verdict,string,false,Separate human verdict on an audited assertion.
+EVIDENCE_SUPPORTS_INDICATOR_CANDIDATE,Evidence,Indicator,claim_entity_type,string,true,Candidate entity type from the frozen machine claim.
+EVIDENCE_SUPPORTS_INDICATOR_CANDIDATE,Evidence,Indicator,claim_machine_candidate_score,double,true,Unrounded machine score on the entity-specific claim.
+EVIDENCE_VALIDATES_WITH_METRIC,Evidence,Indicator,id,string,true,Original stable public relationship ID for a candidate assertion; structural edges use a deterministic ctx_ identifier.
+EVIDENCE_VALIDATES_WITH_METRIC,Evidence,Indicator,source_id,string,true,ID of source node; maps to the relationship start.
+EVIDENCE_VALIDATES_WITH_METRIC,Evidence,Indicator,target_id,string,true,ID of target node; maps to the relationship end.
+EVIDENCE_VALIDATES_WITH_METRIC,Evidence,Indicator,predicate,string,true,Neo4j relationship type.
+EVIDENCE_VALIDATES_WITH_METRIC,Evidence,Indicator,record_layer,string,true,Candidate relation from extraction (relations) or deterministic vocabulary/document link (context_edges).
+EVIDENCE_VALIDATES_WITH_METRIC,Evidence,Indicator,evidence_id,string,true,Public ID of supporting evidence fragment.
+EVIDENCE_VALIDATES_WITH_METRIC,Evidence,Indicator,document_id,string,true,Public ID of source document.
+EVIDENCE_VALIDATES_WITH_METRIC,Evidence,Indicator,claim_id,string,true,Public ID of matched indicator assertion.
+EVIDENCE_VALIDATES_WITH_METRIC,Evidence,Indicator,claim_type,string,true,Original machine action assigned to the assertion.
+EVIDENCE_VALIDATES_WITH_METRIC,Evidence,Indicator,human_review_status,string,true,adjudicated for the 100 human-audited assertions; otherwise not_audited.
+EVIDENCE_VALIDATES_WITH_METRIC,Evidence,Indicator,adjudicated_verdict,string,false,Separate human verdict on an audited assertion.
+EVIDENCE_VALIDATES_WITH_METRIC,Evidence,Indicator,claim_entity_type,string,true,Candidate entity type from the frozen machine claim.
+EVIDENCE_VALIDATES_WITH_METRIC,Evidence,Indicator,claim_machine_candidate_score,double,true,Unrounded machine score on the entity-specific claim.
+INDICATOR_COOCCURS_WITH_METHOD,Indicator,Method,id,string,true,Original stable public relationship ID for a candidate assertion; structural edges use a deterministic ctx_ identifier.
+INDICATOR_COOCCURS_WITH_METHOD,Indicator,Method,source_id,string,true,ID of source node; maps to the relationship start.
+INDICATOR_COOCCURS_WITH_METHOD,Indicator,Method,target_id,string,true,ID of target node; maps to the relationship end.
+INDICATOR_COOCCURS_WITH_METHOD,Indicator,Method,predicate,string,true,Neo4j relationship type.
+INDICATOR_COOCCURS_WITH_METHOD,Indicator,Method,record_layer,string,true,Candidate relation from extraction (relations) or deterministic vocabulary/document link (context_edges).
+INDICATOR_COOCCURS_WITH_METHOD,Indicator,Method,evidence_id,string,true,Public ID of supporting evidence fragment.
+INDICATOR_COOCCURS_WITH_METHOD,Indicator,Method,document_id,string,true,Public ID of source document.
+INDICATOR_COOCCURS_WITH_METHOD,Indicator,Method,claim_id,string,true,Public ID of matched indicator assertion.
+INDICATOR_COOCCURS_WITH_DATA_RESOURCE,Indicator,DataResource,id,string,true,Original stable public relationship ID for a candidate assertion; structural edges use a deterministic ctx_ identifier.
+INDICATOR_COOCCURS_WITH_DATA_RESOURCE,Indicator,DataResource,source_id,string,true,ID of source node; maps to the relationship start.
+INDICATOR_COOCCURS_WITH_DATA_RESOURCE,Indicator,DataResource,target_id,string,true,ID of target node; maps to the relationship end.
+INDICATOR_COOCCURS_WITH_DATA_RESOURCE,Indicator,DataResource,predicate,string,true,Neo4j relationship type.
+INDICATOR_COOCCURS_WITH_DATA_RESOURCE,Indicator,DataResource,record_layer,string,true,Candidate relation from extraction (relations) or deterministic vocabulary/document link (context_edges).
+INDICATOR_COOCCURS_WITH_DATA_RESOURCE,Indicator,DataResource,evidence_id,string,true,Public ID of supporting evidence fragment.
+INDICATOR_COOCCURS_WITH_DATA_RESOURCE,Indicator,DataResource,document_id,string,true,Public ID of source document.
+INDICATOR_COOCCURS_WITH_DATA_RESOURCE,Indicator,DataResource,claim_id,string,true,Public ID of matched indicator assertion.
+HAS_EVIDENCE,Document,Evidence,id,string,true,Original stable public relationship ID for a candidate assertion; structural edges use a deterministic ctx_ identifier.
+HAS_EVIDENCE,Document,Evidence,source_id,string,true,ID of source node; maps to the relationship start.
+HAS_EVIDENCE,Document,Evidence,target_id,string,true,ID of target node; maps to the relationship end.
+HAS_EVIDENCE,Document,Evidence,predicate,string,true,Neo4j relationship type.
+HAS_EVIDENCE,Document,Evidence,record_layer,string,true,Candidate relation from extraction (relations) or deterministic vocabulary/document link (context_edges).
+HAS_PRIMARY_ECOSYSTEM,Document,Ecosystem,id,string,true,Original stable public relationship ID for a candidate assertion; structural edges use a deterministic ctx_ identifier.
+HAS_PRIMARY_ECOSYSTEM,Document,Ecosystem,source_id,string,true,ID of source node; maps to the relationship start.
+HAS_PRIMARY_ECOSYSTEM,Document,Ecosystem,target_id,string,true,ID of target node; maps to the relationship end.
+HAS_PRIMARY_ECOSYSTEM,Document,Ecosystem,predicate,string,true,Neo4j relationship type.
+HAS_PRIMARY_ECOSYSTEM,Document,Ecosystem,record_layer,string,true,Candidate relation from extraction (relations) or deterministic vocabulary/document link (context_edges).
+HAS_DIMENSION,Indicator,Dimension,id,string,true,Original stable public relationship ID for a candidate assertion; structural edges use a deterministic ctx_ identifier.
+HAS_DIMENSION,Indicator,Dimension,source_id,string,true,ID of source node; maps to the relationship start.
+HAS_DIMENSION,Indicator,Dimension,target_id,string,true,ID of target node; maps to the relationship end.
+HAS_DIMENSION,Indicator,Dimension,predicate,string,true,Neo4j relationship type.
+HAS_DIMENSION,Indicator,Dimension,record_layer,string,true,Candidate relation from extraction (relations) or deterministic vocabulary/document link (context_edges).
+IN_LEXICON_SCOPE,Indicator,Ecosystem,id,string,true,Original stable public relationship ID for a candidate assertion; structural edges use a deterministic ctx_ identifier.
+IN_LEXICON_SCOPE,Indicator,Ecosystem,source_id,string,true,ID of source node; maps to the relationship start.
+IN_LEXICON_SCOPE,Indicator,Ecosystem,target_id,string,true,ID of target node; maps to the relationship end.
+IN_LEXICON_SCOPE,Indicator,Ecosystem,predicate,string,true,Neo4j relationship type.
+IN_LEXICON_SCOPE,Indicator,Ecosystem,record_layer,string,true,Candidate relation from extraction (relations) or deterministic vocabulary/document link (context_edges).

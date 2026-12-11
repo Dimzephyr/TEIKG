@@ -1,0 +1,13 @@
+indicator_id,indicator_name,dimension_id,dimension_name,dimension_weight,local_weight_within_dimension,global_weight,aggregation_method,status
+IND-H-001,生态用地比例,D-STRUCT,结构,0.131944263,0.442493334,0.058384457,geometric_mean_pairwise_then_principal_eigenvector,AGENT_SIMULATED_PROXY_ONLY
+IND-H-002,植被覆盖度,D-QUALITY,质量,0.301730260,0.436152678,0.131600461,geometric_mean_pairwise_then_principal_eigenvector,AGENT_SIMULATED_PROXY_ONLY
+IND-H-006,净初级生产力,D-FUNCTION,功能,0.194862003,0.500000000,0.097431001,geometric_mean_pairwise_then_principal_eigenvector,AGENT_SIMULATED_PROXY_ONLY
+IND-H-008,生境质量,D-FUNCTION,功能,0.194862003,0.500000000,0.097431001,geometric_mean_pairwise_then_principal_eigenvector,AGENT_SIMULATED_PROXY_ONLY
+IND-H-016,破碎度,D-STRUCT,结构,0.131944263,0.557506666,0.073559806,geometric_mean_pairwise_then_principal_eigenvector,AGENT_SIMULATED_PROXY_ONLY
+IND-H-017,地表温度,D-QUALITY,质量,0.301730260,0.161582513,0.048754334,geometric_mean_pairwise_then_principal_eigenvector,AGENT_SIMULATED_PROXY_ONLY
+IND-H-019,水面稳定性,D-QUALITY,质量,0.301730260,0.242345888,0.073123088,geometric_mean_pairwise_then_principal_eigenvector,AGENT_SIMULATED_PROXY_ONLY
+IND-H-030,生态恢复力,D-STABILITY,稳定,0.371463474,0.268999707,0.099923566,geometric_mean_pairwise_then_principal_eigenvector,AGENT_SIMULATED_PROXY_ONLY
+IND-H-032,干旱指数,D-STABILITY,稳定,0.371463474,0.359703206,0.133616603,geometric_mean_pairwise_then_principal_eigenvector,AGENT_SIMULATED_PROXY_ONLY
+IND-H-033,人类活动强度,D-STABILITY,稳定,0.371463474,0.169459197,0.062947902,geometric_mean_pairwise_then_principal_eigenvector,AGENT_SIMULATED_PROXY_ONLY
+IND-H-038,变化趋势,D-STABILITY,稳定,0.371463474,0.201837890,0.074975404,geometric_mean_pairwise_then_principal_eigenvector,AGENT_SIMULATED_PROXY_ONLY
+IND-H-041,土壤/水体盐度,D-QUALITY,质量,0.301730260,0.159918921,0.048252378,geometric_mean_pairwise_then_principal_eigenvector,AGENT_SIMULATED_PROXY_ONLY

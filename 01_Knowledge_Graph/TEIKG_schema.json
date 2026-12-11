@@ -1,0 +1,950 @@
+{
+  "name": "Traceable Ecological Indicator Knowledge Graph (TEIKG)",
+  "release_version": "1.0.0",
+  "lineage": "Frozen TEIKG public projection, with bibliographic locators, stable keys for contextual edges, and separate human audit annotations.",
+  "format": "UTF-8 CSV, first-row header, comma separator, double-quote escaping; an empty field represents a missing value. Boolean values are case-insensitive. Nullable and enum describe this frozen release.",
+  "entities": {
+    "Document": "A publication record in the 9,938-paper main corpus. A paper can have no retained passage.",
+    "Evidence": "A machine-retained passage with a one-based page reference. One passage can match several indicators.",
+    "Indicator": "A controlled vocabulary entry. The 59 substantive candidates and four validation metrics share this node label; entity_type distinguishes their roles.",
+    "Ecosystem": "One of eight controlled ecosystem types used for document-level grouping and lexicon scope.",
+    "Dimension": "A controlled assessment dimension from an indicator's vocabulary entry.",
+    "Method": "A controlled method term; a matched term in a passage is evidence of co-occurrence.",
+    "DataResource": "A controlled data-product or resource term; a match is evidence of co-occurrence."
+  },
+  "nodes": {
+    "DataResource": {
+      "file": "nodes_data_resources.csv",
+      "rows": 12,
+      "key": "id",
+      "columns": {
+        "id": {
+          "type": "string",
+          "nullable": false,
+          "null_count": 0,
+          "description": "Unique identifier of this node."
+        },
+        "data_name": {
+          "type": "string",
+          "nullable": false,
+          "null_count": 0,
+          "description": "Controlled data-resource display name."
+        },
+        "aliases": {
+          "type": "string",
+          "nullable": false,
+          "null_count": 0,
+          "description": "Alias list from the frozen controlled vocabulary, retained as one textual value."
+        },
+        "data_category": {
+          "type": "string",
+          "nullable": false,
+          "null_count": 0,
+          "description": "Data-resource vocabulary category.",
+          "observed_enum": [
+            "field_observation",
+            "high_resolution_remote_sensing",
+            "human_pressure",
+            "land_cover",
+            "meteorology",
+            "remote_sensing",
+            "soil",
+            "statistics",
+            "terrain",
+            "water_monitoring"
+          ]
+        }
+      },
+      "sha256": "0caa321a0ca51afc5fca09cf5a2e200020c6ad9212418056a71bbe1241d4d3d5"
+    },
+    "Dimension": {
+      "file": "nodes_dimensions.csv",
+      "rows": 11,
+      "key": "id",
+      "columns": {
+        "id": {
+          "type": "string",
+          "nullable": false,
+          "null_count": 0,
+          "description": "Unique identifier of this node."
+        },
+        "code": {
+          "type": "string",
+          "nullable": false,
+          "null_count": 0,
+          "description": "Controlled category code, equal to this node's ID.",
+          "observed_enum": [
+            "cultural_services",
+            "function",
+            "integrated_value",
+            "pattern_structure",
+            "pressure_operating_state",
+            "provisioning_services",
+            "quality_vitality",
+            "regulating_services",
+            "stability_resilience",
+            "supporting_habitat_services",
+            "validation"
+          ]
+        },
+        "name_zh": {
+          "type": "string",
+          "nullable": false,
+          "null_count": 0,
+          "description": "Chinese display name of the controlled category."
+        }
+      },
+      "sha256": "8b39c312bed6444ad44ff555c6dd1e3d91a42b95693987452637cd7dfebc5817"
+    },
+    "Document": {
+      "file": "nodes_documents.csv",
+      "rows": 9938,
+      "key": "id",
+      "columns": {
+        "id": {
+          "type": "string",
+          "nullable": false,
+          "null_count": 0,
+          "description": "Unique identifier of this node."
+        },
+        "year": {
+          "type": "integer",
+          "nullable": false,
+          "null_count": 0,
+          "description": "Publication year recorded for the canonical paper."
+        },
+        "primary_ecosystem": {
+          "type": "string",
+          "nullable": false,
+          "null_count": 0,
+          "description": "Primary ecosystem assigned to the whole publication; document exports use canonical ecosystem codes, and private evidence retains the historical source-language tag.",
+          "observed_enum": [
+            "cropland",
+            "desert",
+            "forest",
+            "grassland",
+            "lake",
+            "river",
+            "urban",
+            "wetland"
+          ],
+          "references": "ecosystems.id"
+        },
+        "regional_fit": {
+          "type": "string",
+          "nullable": false,
+          "null_count": 0,
+          "description": "Geographical transfer category used by the extraction archive.",
+          "observed_enum": [
+            "direct_ningxia",
+            "general_transfer",
+            "similar_arid_region"
+          ]
+        },
+        "total_pages": {
+          "type": "integer",
+          "nullable": false,
+          "null_count": 0,
+          "description": "Number of PDF pages in the archived document."
+        },
+        "title": {
+          "description": "Bibliographic title from a source file or matched catalog. Catalog-only candidates must also agree with the complete typeset heading.",
+          "type": "string",
+          "nullable": true,
+          "null_count": 1382
+        },
+        "doi": {
+          "description": "Normalized DOI recorded in the source publication or a matched catalog record.",
+          "type": "string",
+          "nullable": true,
+          "null_count": 522
+        },
+        "journal": {
+          "description": "Periodical supported by a source metadata field, a catalog record, or a journal header on the source page.",
+          "type": "string",
+          "nullable": true,
+          "null_count": 3054
+        },
+        "title_source": {
+          "description": "Provenance of the title field. Missing where the title was withheld.",
+          "type": "string",
+          "nullable": true,
+          "null_count": 1382
+        },
+        "doi_source": {
+          "description": "Provenance of the DOI field. Missing where no single DOI was retained.",
+          "type": "string",
+          "nullable": true,
+          "null_count": 522
+        },
+        "journal_source": {
+          "description": "Provenance of the journal field. Missing where no supported journal was retained.",
+          "type": "string",
+          "nullable": true,
+          "null_count": 3054
+        }
+      },
+      "sha256": "2de3ccdac6286212b032fb727a76ad68a3fc90c50a927a033d61f406f4d02d05"
+    },
+    "Ecosystem": {
+      "file": "nodes_ecosystems.csv",
+      "rows": 8,
+      "key": "id",
+      "columns": {
+        "id": {
+          "type": "string",
+          "nullable": false,
+          "null_count": 0,
+          "description": "Unique identifier of this node."
+        },
+        "code": {
+          "type": "string",
+          "nullable": false,
+          "null_count": 0,
+          "description": "Controlled category code, equal to this node's ID.",
+          "observed_enum": [
+            "cropland",
+            "desert",
+            "forest",
+            "grassland",
+            "lake",
+            "river",
+            "urban",
+            "wetland"
+          ]
+        },
+        "name_zh": {
+          "type": "string",
+          "nullable": false,
+          "null_count": 0,
+          "description": "Chinese display name of the controlled category."
+        }
+      },
+      "sha256": "2d0efd03fb45a4219ae80f1f8f6eeebd2ee04fb0bb2c8286d449a7c66424852a"
+    },
+    "Evidence": {
+      "file": "nodes_evidence.csv",
+      "rows": 191302,
+      "key": "id",
+      "columns": {
+        "id": {
+          "type": "string",
+          "nullable": false,
+          "null_count": 0,
+          "description": "Unique identifier of this node."
+        },
+        "document_id": {
+          "type": "string",
+          "nullable": false,
+          "null_count": 0,
+          "description": "Identifier of the source publication.",
+          "references": "documents.id"
+        },
+        "pdf_page": {
+          "type": "integer",
+          "nullable": false,
+          "null_count": 0,
+          "description": "One-based PDF page index in the source archive, independent of the printed page number."
+        },
+        "claim_type": {
+          "type": "string",
+          "nullable": false,
+          "null_count": 0,
+          "description": "Machine action assigned to the passage or entity. The fragment distribution counts each passage once. Claims are entity-specific. The five-label selection set is used, calculated, selected, validated and defined.",
+          "observed_enum": [
+            "calculated",
+            "defined",
+            "limited",
+            "mentioned",
+            "selected",
+            "used",
+            "validated"
+          ]
+        },
+        "machine_candidate_score": {
+          "type": "double",
+          "nullable": false,
+          "null_count": 0,
+          "description": "Numerical score from the extraction rules, not a probability calibrated against human judgments."
+        }
+      },
+      "sha256": "1b1c44500c2da3a0e5eb3e52c42930639accb21c846867f5f294b61a1a8d1a5e"
+    },
+    "Indicator": {
+      "file": "nodes_indicators.csv",
+      "rows": 63,
+      "key": "id",
+      "columns": {
+        "id": {
+          "type": "string",
+          "nullable": false,
+          "null_count": 0,
+          "description": "Unique identifier of this node."
+        },
+        "preferred_name": {
+          "type": "string",
+          "nullable": false,
+          "null_count": 0,
+          "description": "Controlled indicator name in the frozen lexicon."
+        },
+        "indicator_kind": {
+          "type": "string",
+          "nullable": false,
+          "null_count": 0,
+          "description": "Substantive domain or validation-metric role in the frozen lexicon.",
+          "observed_enum": [
+            "health_basic",
+            "pressure_or_driver",
+            "service_monetary",
+            "service_physical",
+            "validation_metric"
+          ]
+        },
+        "dimension_id": {
+          "type": "string",
+          "nullable": false,
+          "null_count": 0,
+          "description": "Controlled primary assessment dimension identifier.",
+          "observed_enum": [
+            "cultural_services",
+            "function",
+            "integrated_value",
+            "pattern_structure",
+            "pressure_operating_state",
+            "provisioning_services",
+            "quality_vitality",
+            "regulating_services",
+            "stability_resilience",
+            "supporting_habitat_services",
+            "validation"
+          ],
+          "references": "dimensions.id"
+        },
+        "polarity": {
+          "type": "string",
+          "nullable": false,
+          "null_count": 0,
+          "description": "Interpretation of increasing indicator values in the vocabulary.",
+          "observed_enum": [
+            "context_dependent",
+            "negative",
+            "optimal_range",
+            "positive"
+          ]
+        },
+        "unit_hint": {
+          "type": "string",
+          "nullable": false,
+          "null_count": 0,
+          "description": "Suggested vocabulary unit, distinct from the unit of a regional implementation."
+        },
+        "ecosystem_scope": {
+          "type": "string",
+          "nullable": false,
+          "null_count": 0,
+          "description": "Semicolon-delimited original vocabulary scope or 'all'."
+        },
+        "entity_type": {
+          "type": "string",
+          "nullable": false,
+          "null_count": 0,
+          "description": "Frozen entity role. In the indicator vocabulary, INDICATOR and VALIDATION distinguish substantive entries from validation metrics.",
+          "observed_enum": [
+            "INDICATOR",
+            "VALIDATION"
+          ]
+        },
+        "aliases": {
+          "type": "string",
+          "nullable": false,
+          "null_count": 0,
+          "description": "Alias list from the frozen controlled vocabulary, retained as one textual value."
+        },
+        "data_availability_nx": {
+          "type": "string",
+          "nullable": false,
+          "null_count": 0,
+          "description": "Regional availability category in the vocabulary, distinct from observed 2025 grid coverage.",
+          "observed_enum": [
+            "available",
+            "partly_available"
+          ]
+        },
+        "complexity": {
+          "type": "string",
+          "nullable": false,
+          "null_count": 0,
+          "description": "Vocabulary category for implementation complexity.",
+          "observed_enum": [
+            "high",
+            "low",
+            "medium"
+          ]
+        }
+      },
+      "sha256": "92fafe0b26950672c764a1e48c63f4211863521335ae79e2476d35ff99a1902f"
+    },
+    "Method": {
+      "file": "nodes_methods.csv",
+      "rows": 18,
+      "key": "id",
+      "columns": {
+        "id": {
+          "type": "string",
+          "nullable": false,
+          "null_count": 0,
+          "description": "Unique identifier of this node."
+        },
+        "method_name": {
+          "type": "string",
+          "nullable": false,
+          "null_count": 0,
+          "description": "Controlled method display name."
+        },
+        "aliases": {
+          "type": "string",
+          "nullable": false,
+          "null_count": 0,
+          "description": "Alias list from the frozen controlled vocabulary, retained as one textual value."
+        },
+        "method_role": {
+          "type": "string",
+          "nullable": false,
+          "null_count": 0,
+          "description": "Role assigned in the methods vocabulary.",
+          "observed_enum": [
+            "NPP_model",
+            "aggregation",
+            "classification_or_screening",
+            "ecosystem_service_model",
+            "health_framework",
+            "indicator_screening",
+            "landscape_analysis",
+            "monetary_valuation",
+            "soil_retention_model",
+            "stability",
+            "validation",
+            "weighting"
+          ]
+        }
+      },
+      "sha256": "6a37e9cfc68e0625f9e2a8ef9321fc45400ce43d8da42fa2b22e114c71d55868"
+    }
+  },
+  "relationships": {
+    "EVIDENCE_SUPPORTS_INDICATOR_CANDIDATE": {
+      "table": "relations",
+      "domain": "Evidence",
+      "range": "Indicator",
+      "meaning": "Candidate match to a substantive indicator, one edge per entity-level claim. A machine label, including mentioned or limited, does not establish substantive use.",
+      "edge_count": 210622,
+      "outgoing_per_domain_node": {
+        "min": 0,
+        "max": 11,
+        "participating_nodes": 176443
+      },
+      "incoming_per_range_node": {
+        "min": 0,
+        "max": 20695,
+        "participating_nodes": 59
+      },
+      "file": "relationships_evidence_supports_indicator_candidate.csv",
+      "rows": 210622,
+      "key": "id",
+      "columns": {
+        "id": {
+          "description": "Original stable public relationship ID for a candidate assertion; structural edges use a deterministic ctx_ identifier.",
+          "type": "string",
+          "nullable": false
+        },
+        "source_id": {
+          "description": "ID of source node; maps to the relationship start.",
+          "type": "string",
+          "nullable": false
+        },
+        "target_id": {
+          "description": "ID of target node; maps to the relationship end.",
+          "type": "string",
+          "nullable": false
+        },
+        "predicate": {
+          "description": "Neo4j relationship type.",
+          "type": "string",
+          "nullable": false
+        },
+        "record_layer": {
+          "description": "Candidate relation from extraction (relations) or deterministic vocabulary/document link (context_edges).",
+          "type": "string",
+          "nullable": false
+        },
+        "evidence_id": {
+          "description": "Public ID of supporting evidence fragment.",
+          "type": "string",
+          "nullable": false
+        },
+        "document_id": {
+          "description": "Public ID of source document.",
+          "type": "string",
+          "nullable": false
+        },
+        "claim_id": {
+          "description": "Public ID of matched indicator assertion.",
+          "type": "string",
+          "nullable": false
+        },
+        "claim_type": {
+          "description": "Original machine action assigned to the assertion.",
+          "type": "string",
+          "nullable": false
+        },
+        "human_review_status": {
+          "description": "adjudicated for the 100 human-audited assertions; otherwise not_audited.",
+          "type": "string",
+          "nullable": false
+        },
+        "adjudicated_verdict": {
+          "description": "Separate human verdict on an audited assertion.",
+          "type": "string",
+          "nullable": true
+        },
+        "claim_entity_type": {
+          "description": "Candidate entity type from the frozen machine claim.",
+          "type": "string",
+          "nullable": false
+        },
+        "claim_machine_candidate_score": {
+          "description": "Unrounded machine score on the entity-specific claim.",
+          "type": "double",
+          "nullable": false
+        }
+      },
+      "sha256": "b21fb59ccfd2784ac6ac43c6d187e85e7563d609f06ff00b897eb255421cc02d"
+    },
+    "EVIDENCE_VALIDATES_WITH_METRIC": {
+      "table": "relations",
+      "domain": "Evidence",
+      "range": "Indicator",
+      "meaning": "Candidate match to one of four validation-metric vocabulary entries. This predicate alone establishes neither human confirmation nor external validation.",
+      "edge_count": 17999,
+      "outgoing_per_domain_node": {
+        "min": 0,
+        "max": 3,
+        "participating_nodes": 16825
+      },
+      "incoming_per_range_node": {
+        "min": 0,
+        "max": 9822,
+        "participating_nodes": 4
+      },
+      "file": "relationships_evidence_validates_with_metric.csv",
+      "rows": 17999,
+      "key": "id",
+      "columns": {
+        "id": {
+          "description": "Original stable public relationship ID for a candidate assertion; structural edges use a deterministic ctx_ identifier.",
+          "type": "string",
+          "nullable": false
+        },
+        "source_id": {
+          "description": "ID of source node; maps to the relationship start.",
+          "type": "string",
+          "nullable": false
+        },
+        "target_id": {
+          "description": "ID of target node; maps to the relationship end.",
+          "type": "string",
+          "nullable": false
+        },
+        "predicate": {
+          "description": "Neo4j relationship type.",
+          "type": "string",
+          "nullable": false
+        },
+        "record_layer": {
+          "description": "Candidate relation from extraction (relations) or deterministic vocabulary/document link (context_edges).",
+          "type": "string",
+          "nullable": false
+        },
+        "evidence_id": {
+          "description": "Public ID of supporting evidence fragment.",
+          "type": "string",
+          "nullable": false
+        },
+        "document_id": {
+          "description": "Public ID of source document.",
+          "type": "string",
+          "nullable": false
+        },
+        "claim_id": {
+          "description": "Public ID of matched indicator assertion.",
+          "type": "string",
+          "nullable": false
+        },
+        "claim_type": {
+          "description": "Original machine action assigned to the assertion.",
+          "type": "string",
+          "nullable": false
+        },
+        "human_review_status": {
+          "description": "adjudicated for the 100 human-audited assertions; otherwise not_audited.",
+          "type": "string",
+          "nullable": false
+        },
+        "adjudicated_verdict": {
+          "description": "Separate human verdict on an audited assertion.",
+          "type": "string",
+          "nullable": true
+        },
+        "claim_entity_type": {
+          "description": "Candidate entity type from the frozen machine claim.",
+          "type": "string",
+          "nullable": false
+        },
+        "claim_machine_candidate_score": {
+          "description": "Unrounded machine score on the entity-specific claim.",
+          "type": "double",
+          "nullable": false
+        }
+      },
+      "sha256": "deabea73bfd8aa2ae8cc1bc9ffdefe273834e99bc051148cd3de50325666a0d6"
+    },
+    "INDICATOR_COOCCURS_WITH_METHOD": {
+      "table": "relations",
+      "domain": "Indicator",
+      "range": "Method",
+      "meaning": "A method and indicator matched in the same passage. Each evidence-qualified match is retained, including repeated endpoint pairs.",
+      "edge_count": 12248,
+      "outgoing_per_domain_node": {
+        "min": 0,
+        "max": 2291,
+        "participating_nodes": 62
+      },
+      "incoming_per_range_node": {
+        "min": 25,
+        "max": 4962,
+        "participating_nodes": 18
+      },
+      "file": "relationships_indicator_cooccurs_with_method.csv",
+      "rows": 12248,
+      "key": "id",
+      "columns": {
+        "id": {
+          "description": "Original stable public relationship ID for a candidate assertion; structural edges use a deterministic ctx_ identifier.",
+          "type": "string",
+          "nullable": false
+        },
+        "source_id": {
+          "description": "ID of source node; maps to the relationship start.",
+          "type": "string",
+          "nullable": false
+        },
+        "target_id": {
+          "description": "ID of target node; maps to the relationship end.",
+          "type": "string",
+          "nullable": false
+        },
+        "predicate": {
+          "description": "Neo4j relationship type.",
+          "type": "string",
+          "nullable": false
+        },
+        "record_layer": {
+          "description": "Candidate relation from extraction (relations) or deterministic vocabulary/document link (context_edges).",
+          "type": "string",
+          "nullable": false
+        },
+        "evidence_id": {
+          "description": "Public ID of supporting evidence fragment.",
+          "type": "string",
+          "nullable": false
+        },
+        "document_id": {
+          "description": "Public ID of source document.",
+          "type": "string",
+          "nullable": false
+        },
+        "claim_id": {
+          "description": "Public ID of matched indicator assertion.",
+          "type": "string",
+          "nullable": false
+        }
+      },
+      "sha256": "b08cfd632b73ebda4dd726c1d097b0c3fc98e3d16b0f15fffdb590004eb8c8f9"
+    },
+    "INDICATOR_COOCCURS_WITH_DATA_RESOURCE": {
+      "table": "relations",
+      "domain": "Indicator",
+      "range": "DataResource",
+      "meaning": "A data-resource term and indicator matched in the same passage. A match does not establish that the resource measured that indicator.",
+      "edge_count": 35408,
+      "outgoing_per_domain_node": {
+        "min": 0,
+        "max": 3421,
+        "participating_nodes": 62
+      },
+      "incoming_per_range_node": {
+        "min": 101,
+        "max": 13735,
+        "participating_nodes": 12
+      },
+      "file": "relationships_indicator_cooccurs_with_data_resource.csv",
+      "rows": 35408,
+      "key": "id",
+      "columns": {
+        "id": {
+          "description": "Original stable public relationship ID for a candidate assertion; structural edges use a deterministic ctx_ identifier.",
+          "type": "string",
+          "nullable": false
+        },
+        "source_id": {
+          "description": "ID of source node; maps to the relationship start.",
+          "type": "string",
+          "nullable": false
+        },
+        "target_id": {
+          "description": "ID of target node; maps to the relationship end.",
+          "type": "string",
+          "nullable": false
+        },
+        "predicate": {
+          "description": "Neo4j relationship type.",
+          "type": "string",
+          "nullable": false
+        },
+        "record_layer": {
+          "description": "Candidate relation from extraction (relations) or deterministic vocabulary/document link (context_edges).",
+          "type": "string",
+          "nullable": false
+        },
+        "evidence_id": {
+          "description": "Public ID of supporting evidence fragment.",
+          "type": "string",
+          "nullable": false
+        },
+        "document_id": {
+          "description": "Public ID of source document.",
+          "type": "string",
+          "nullable": false
+        },
+        "claim_id": {
+          "description": "Public ID of matched indicator assertion.",
+          "type": "string",
+          "nullable": false
+        }
+      },
+      "sha256": "46b0f4a6c72e25eec2979ff07bdb7b3ce3c14ddab8e4fb9631d31b602f6538c8"
+    },
+    "HAS_EVIDENCE": {
+      "table": "context_edges",
+      "domain": "Document",
+      "range": "Evidence",
+      "meaning": "Source-paper containment. One paper contains zero or more retained records; each evidence record has exactly one source document.",
+      "edge_count": 191302,
+      "outgoing_per_domain_node": {
+        "min": 0,
+        "max": 40,
+        "participating_nodes": 9537
+      },
+      "incoming_per_range_node": {
+        "min": 1,
+        "max": 1,
+        "participating_nodes": 191302
+      },
+      "file": "relationships_has_evidence.csv",
+      "rows": 191302,
+      "key": "id",
+      "columns": {
+        "id": {
+          "description": "Original stable public relationship ID for a candidate assertion; structural edges use a deterministic ctx_ identifier.",
+          "type": "string",
+          "nullable": false
+        },
+        "source_id": {
+          "description": "ID of source node; maps to the relationship start.",
+          "type": "string",
+          "nullable": false
+        },
+        "target_id": {
+          "description": "ID of target node; maps to the relationship end.",
+          "type": "string",
+          "nullable": false
+        },
+        "predicate": {
+          "description": "Neo4j relationship type.",
+          "type": "string",
+          "nullable": false
+        },
+        "record_layer": {
+          "description": "Candidate relation from extraction (relations) or deterministic vocabulary/document link (context_edges).",
+          "type": "string",
+          "nullable": false
+        }
+      },
+      "sha256": "a961d0e1846b3de0db8085af2d1bc55f09423d75e9d2f94ce4bf9a5f7b604c1e"
+    },
+    "HAS_PRIMARY_ECOSYSTEM": {
+      "table": "context_edges",
+      "domain": "Document",
+      "range": "Ecosystem",
+      "meaning": "Primary ecosystem of the paper used for selection counts. This assignment is distinct from a reviewer's passage-specific attribution.",
+      "edge_count": 9938,
+      "outgoing_per_domain_node": {
+        "min": 1,
+        "max": 1,
+        "participating_nodes": 9938
+      },
+      "incoming_per_range_node": {
+        "min": 232,
+        "max": 2390,
+        "participating_nodes": 8
+      },
+      "file": "relationships_has_primary_ecosystem.csv",
+      "rows": 9938,
+      "key": "id",
+      "columns": {
+        "id": {
+          "description": "Original stable public relationship ID for a candidate assertion; structural edges use a deterministic ctx_ identifier.",
+          "type": "string",
+          "nullable": false
+        },
+        "source_id": {
+          "description": "ID of source node; maps to the relationship start.",
+          "type": "string",
+          "nullable": false
+        },
+        "target_id": {
+          "description": "ID of target node; maps to the relationship end.",
+          "type": "string",
+          "nullable": false
+        },
+        "predicate": {
+          "description": "Neo4j relationship type.",
+          "type": "string",
+          "nullable": false
+        },
+        "record_layer": {
+          "description": "Candidate relation from extraction (relations) or deterministic vocabulary/document link (context_edges).",
+          "type": "string",
+          "nullable": false
+        }
+      },
+      "sha256": "4d4d34f81eb619f16b03e14b882fdf8883bc7c854e18e50da69ee9ba333e31f8"
+    },
+    "HAS_DIMENSION": {
+      "table": "context_edges",
+      "domain": "Indicator",
+      "range": "Dimension",
+      "meaning": "Primary assessment dimension in the controlled vocabulary.",
+      "edge_count": 63,
+      "outgoing_per_domain_node": {
+        "min": 1,
+        "max": 1,
+        "participating_nodes": 63
+      },
+      "incoming_per_range_node": {
+        "min": 1,
+        "max": 15,
+        "participating_nodes": 11
+      },
+      "file": "relationships_has_dimension.csv",
+      "rows": 63,
+      "key": "id",
+      "columns": {
+        "id": {
+          "description": "Original stable public relationship ID for a candidate assertion; structural edges use a deterministic ctx_ identifier.",
+          "type": "string",
+          "nullable": false
+        },
+        "source_id": {
+          "description": "ID of source node; maps to the relationship start.",
+          "type": "string",
+          "nullable": false
+        },
+        "target_id": {
+          "description": "ID of target node; maps to the relationship end.",
+          "type": "string",
+          "nullable": false
+        },
+        "predicate": {
+          "description": "Neo4j relationship type.",
+          "type": "string",
+          "nullable": false
+        },
+        "record_layer": {
+          "description": "Candidate relation from extraction (relations) or deterministic vocabulary/document link (context_edges).",
+          "type": "string",
+          "nullable": false
+        }
+      },
+      "sha256": "e5112e4246b1a208bb5a1f3d88f62c09d58211a1f9c90ad8926c98190554a3f2"
+    },
+    "IN_LEXICON_SCOPE": {
+      "table": "context_edges",
+      "domain": "Indicator",
+      "range": "Ecosystem",
+      "meaning": "Allowed ecosystem from the controlled vocabulary. 'all' expands to eight edges; 'farmland' maps to 'cropland'. This gate does not assert a confirmed application.",
+      "edge_count": 377,
+      "outgoing_per_domain_node": {
+        "min": 1,
+        "max": 8,
+        "participating_nodes": 63
+      },
+      "incoming_per_range_node": {
+        "min": 38,
+        "max": 57,
+        "participating_nodes": 8
+      },
+      "file": "relationships_in_lexicon_scope.csv",
+      "rows": 377,
+      "key": "id",
+      "columns": {
+        "id": {
+          "description": "Original stable public relationship ID for a candidate assertion; structural edges use a deterministic ctx_ identifier.",
+          "type": "string",
+          "nullable": false
+        },
+        "source_id": {
+          "description": "ID of source node; maps to the relationship start.",
+          "type": "string",
+          "nullable": false
+        },
+        "target_id": {
+          "description": "ID of target node; maps to the relationship end.",
+          "type": "string",
+          "nullable": false
+        },
+        "predicate": {
+          "description": "Neo4j relationship type.",
+          "type": "string",
+          "nullable": false
+        },
+        "record_layer": {
+          "description": "Candidate relation from extraction (relations) or deterministic vocabulary/document link (context_edges).",
+          "type": "string",
+          "nullable": false
+        }
+      },
+      "sha256": "b1c072ff7a6e5550d5f93bf2c713b0d175cbc0c3e93e8579f855b21fb2dc5f72"
+    }
+  },
+  "sidecar": {
+    "file": "02_Literature_and_Evidence_Data/claim_records.csv",
+    "rows": 228621,
+    "mapping": {
+      "id": "claim_id",
+      "document_id": "document_id",
+      "evidence_id": "start node id",
+      "indicator_id": "end node id",
+      "claim_type": "claim_type",
+      "entity_type": "claim_entity_type",
+      "machine_candidate_score": "claim_machine_candidate_score"
+    }
+  },
+  "interpretation": {
+    "multigraph": "The physical primary key for a candidate edge is its row ID. Co-occurrences with the same endpoints and predicate may have different source evidence and must be retained.",
+    "claim": "Each entity-specific claim belongs to one document, one passage and one indicator or validation metric. It corresponds to exactly one evidence→indicator edge. One claim may also qualify co-occurrence edges.",
+    "selection": "Group by the publication's primary ecosystem, apply the vocabulary scope, select the five core labels, then de-duplicate papers per indicator and ecosystem. A scope edge is not a passage-level application assertion.",
+    "review": "Raw statements retain their machine labels. The 100-claim expert audit is a separate adjudication overlay joined via claim_id; its verdict does not overwrite the selection graph. A confirmed application is a human review and query construct.",
+    "private_public": "Private evidence includes source text and locators. Public graph IDs for papers, passages, claims and candidate relations are pseudonyms. The public passage locator is meaningful within this release."
+  }
+}

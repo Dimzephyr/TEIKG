@@ -1,0 +1,8 @@
+indicator_id,indicator_name,service_dimension_id,service_dimension_name,dimension_weight,local_weight_within_dimension,global_weight,aggregation_method,status
+IND-S-001,农产品供给,D-SUPPLY,供给,0.176370027,0.333333333,0.058790009,geometric_mean_pairwise_then_principal_eigenvector,AGENT_SIMULATED_PROXY_ONLY
+IND-S-003,水资源供给,D-SUPPLY,供给,0.176370027,0.666666667,0.117580018,geometric_mean_pairwise_then_principal_eigenvector,AGENT_SIMULATED_PROXY_ONLY
+IND-S-004,水源涵养,D-REGULATION,调节,0.492734661,0.363636364,0.179176240,geometric_mean_pairwise_then_principal_eigenvector,AGENT_SIMULATED_PROXY_ONLY
+IND-S-005,碳储量,D-REGULATION,调节,0.492734661,0.181818182,0.089588120,geometric_mean_pairwise_then_principal_eigenvector,AGENT_SIMULATED_PROXY_ONLY
+IND-S-006,固碳量,D-REGULATION,调节,0.492734661,0.090909091,0.044794060,geometric_mean_pairwise_then_principal_eigenvector,AGENT_SIMULATED_PROXY_ONLY
+IND-S-007,土壤保持量,D-REGULATION,调节,0.492734661,0.363636364,0.179176240,geometric_mean_pairwise_then_principal_eigenvector,AGENT_SIMULATED_PROXY_ONLY
+IND-S-009,生物多样性维护,D-SUPPORT,支撑,0.330895312,1.000000000,0.330895312,single_indicator_in_dimension,AGENT_SIMULATED_PROXY_ONLY

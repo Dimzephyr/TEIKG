@@ -1,0 +1,9 @@
+TEIKG public research release 1.0.0
+
+The TEIKG contributors license their original Python, Cypher, JavaScript, shell code, and other original software in this release under the MIT License. See LICENSES/MIT.txt.
+
+The contributors license their original graph assertions and topology, ontology, schema, adjudications, indicator-selection outputs, original documentation, noncartographic figure artwork, and original contributions to derived regional tables under Creative Commons Attribution 4.0 International. See LICENSES/CC-BY-4.0.txt.
+
+Bibliographic facts and the rights in external publications and data products follow their sources. An attribution statement, applicable product terms, and the distribution decision for each regional input are recorded in 04_Ningxia_Regional_Data/regional_data_sources.csv. Where a table combines team work with fields based on a third-party product, retain the product attribution and consult 06_Reproduction_Documentation/COPYRIGHT_POLICY.md. The database dump has the same rights scope as the CSV records it contains. The public distribution includes no Neo4j or Java installation.
+
+Suggested attribution: TEIKG contributors (2026), Traceable Ecological Indicator Knowledge Graph (TEIKG), version 1.0.0. Supply the release identifier assigned to the actual version used and describe changes.
