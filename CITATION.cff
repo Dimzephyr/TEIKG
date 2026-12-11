@@ -3,7 +3,11 @@ message: "Please cite the version of the data and code used in your analysis."
 type: dataset
 title: "Traceable Ecological Indicator Knowledge Graph (TEIKG): evidence, indicator selection, and regional data for Ningxia"
 authors:
-  - name: "TEIKG contributors"
+  - family-names: "Wang"
+    given-names: "Bingyao"
+  - family-names: "Kong"
+    given-names: "Weijiang"
+doi: "10.5281/zenodo.25088953"
 version: "1.0.0"
 keywords:
   - ecological indicators

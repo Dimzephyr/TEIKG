@@ -17,6 +17,6 @@ The command checks claim lineage, reconstructs the two methods’ lists, evaluat
 
 ## Archiving and citation
 
-Use one archival record for the versioned data and code. A maintained copy of the code can point to that record once a deposit identifier exists. Cite the release using [CITATION.cff](CITATION.cff). Project code is MIT licensed. The schema, ontology, original documentation and project-authored data use CC BY 4.0. Source-provider material retains its own terms. See the [license notice](LICENSE) and [regional source ledger](04_Ningxia_Regional_Data/regional_data_sources.csv).
+Wang, B. and Kong, W. (2026). *Traceable Ecological Indicator Knowledge Graph (TEIKG): evidence, indicator selection, and regional data for Ningxia* (v1.0.0). Zenodo. [https://doi.org/10.5281/zenodo.25088953](https://doi.org/10.5281/zenodo.25088953). Cite the release using [CITATION.cff](CITATION.cff). Project code is MIT licensed. The schema, ontology, original documentation and project-authored data use CC BY 4.0. Source-provider material retains its own terms. See the [license notice](LICENSE) and [regional source ledger](04_Ningxia_Regional_Data/regional_data_sources.csv).
 
 Ancillary guides and scripts use paths relative to the full research archive. Run them in the extracted full archive whenever they refer to scientific data or previews.
