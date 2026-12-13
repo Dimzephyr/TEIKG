@@ -2,7 +2,7 @@
 
 TEIKG links ecological indicators to the source pages of 9,938 publications covering eight ecosystem types. The regional case compares indicator selection for grasslands, croplands and rivers in Ningxia, China.
 
-Version **1.1.0** adds the [manuscript companion](paper/V43/README.md) for *Selecting ecological indicators across ecosystems with a knowledge graph of published evidence*. The original graph, scoring engine and v1.0.0 analysis scripts are unchanged.
+Version **1.1.0** adds the [manuscript companion](paper/V43/README.md) for *A traceable knowledge graph for ecological indicator selection across ecosystems*. The original graph, scoring engine and v1.0.0 analysis scripts are unchanged.
 
 ## Reproduce the manuscript results
 

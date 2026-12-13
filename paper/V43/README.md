@@ -1,6 +1,6 @@
 # TEIKG manuscript companion · V43
 
-This directory adds code for *Selecting ecological indicators across ecosystems with a knowledge graph of published evidence*. The original v1.0.0 release and its DOI https://doi.org/10.5281/zenodo.25088953 identify the frozen graph, scoring engine and base data. The present directory is a companion to that release. It does not change its defaults.
+This directory adds code for *A traceable knowledge graph for ecological indicator selection across ecosystems*. The original v1.0.0 release and its DOI https://doi.org/10.5281/zenodo.25088953 identify the frozen graph, scoring engine and base data. The present directory is a companion to that release. It does not change its defaults.
 
 ## Verify the companion
 
