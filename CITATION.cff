@@ -7,12 +7,15 @@ authors:
     given-names: "Bingyao"
   - family-names: "Kong"
     given-names: "Weijiang"
-doi: "10.5281/zenodo.25088953"
-version: "1.0.0"
+doi: "10.5281/zenodo.25154222"
+version: "1.1.0"
+date-released: 2026-12-13
+repository-code: "https://github.com/Dimzephyr/TEIKG"
 keywords:
   - ecological indicators
   - knowledge graph
   - evidence provenance
   - regional monitoring
   - Ningxia
-
+  - indicator selection
+  - error propagation
